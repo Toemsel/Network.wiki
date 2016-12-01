@@ -4,7 +4,7 @@
 Personal programming blog
 </td>
 <td>
-<a href="(http://www.indie-dev.at/)">Indie-Dev</a>
+<a href="http://www.indie-dev.at/">Indie-Dev</a>
 </td>
 </tr>
 <tr>
@@ -24,4 +24,41 @@ Network Library directly on NuGet
 <a href="https://www.nuget.org/packages/Network/">NuGet</a>
 </td>
 </tr>
+
+
+
+<tr>
+<td>
+Direct downloads (SourceCode, Examples, Documentations, Binaries)
+</td>
+<td>
+<a href="http://www.indie-dev.at/?page_id=480">Direct Download</a>
+</td>
+</tr>
+
+<tr>
+<td>
+Licence agreement
+</td>
+<td>
+<a href="http://www.indie-dev.at/?page_id=525">Licence</a>
+</td>
+</tr>
+<tr>
+<td>
+Forum to suggest features
+</td>
+<td>
+<a href="http://www.indie-dev.at/?forum=c-network-library">Forum</a>
+</td>
+</tr>
+<tr>
+<td>
+Online Documentation (Help files)
+</td>
+<td>
+<a href="http://www.indie-dev.at/?page_id=476">Forum</a>
+</td>
+</tr>
+
 </table>
