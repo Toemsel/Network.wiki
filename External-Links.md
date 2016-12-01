@@ -60,5 +60,6 @@ Online Documentation (Help files)
 <a href="http://www.indie-dev.at/?page_id=476">Documentation</a>
 </td>
 </tr>
-
 </table>
+
+Please do not hesitate to create a new forum topic or sending me an email via: thomas.christof@indie-dev.at
