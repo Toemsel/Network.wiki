@@ -57,7 +57,7 @@ Forum to suggest features
 Online Documentation (Help files)
 </td>
 <td>
-<a href="http://www.indie-dev.at/?page_id=476">Forum</a>
+<a href="http://www.indie-dev.at/?page_id=476">Documentation</a>
 </td>
 </tr>
 
