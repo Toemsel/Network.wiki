@@ -1,7 +1,10 @@
 <table>
 <tr>
 <td>
-[Indie-Dev](http://www.indie-dev.at/)
+Personal programming blog.
+</td>
+<td>
+<a href="(http://www.indie-dev.at/)">Indie-Dev</a>
 </td>
 </tr>
 <tr>
