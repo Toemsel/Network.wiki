@@ -22,4 +22,4 @@ Clients could connect now, but nothing would happen at all. You can apply additi
 
 `serverConnectionContainer.ConnectionLost += (connection, type, reason) => { };`
 
-Will be rised if a connection has been closed. Reasons for a close.
+Will be rised if a connection has been closed. Reasons for a [close](https://github.com/Toemsel/Network/wiki/Close-Reasons).
