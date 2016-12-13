@@ -1,7 +1,8 @@
 Welcome to the Network wiki!
 
 Content of the Wiki
-* Installation Guide
+* Requirements
+* [Installation Guide](https://github.com/Toemsel/Network/wiki/Installation-Guide)
 * Create a Server
 * Connect with a client
 * Send packets
