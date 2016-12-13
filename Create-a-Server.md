@@ -21,4 +21,5 @@ That's it. The _PORT_ placeholder represents the port which should be used to li
 Clients could connect now, but nothing would happen at all. You can apply additional settings to listen to events and to limit stuff.
 
 `serverConnectionContainer.ConnectionLost += (connection, type, reason) => { };`
+
 Will be rised if a connection has been closed. Reasons for a close.
