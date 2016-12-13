@@ -6,3 +6,4 @@ Content of the Wiki
 * Connect with a client
 * Send packets
 * Receive packets
+* Restrictions
