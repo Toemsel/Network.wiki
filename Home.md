@@ -1,1 +1,1 @@
-[Indie-Dev](https://www.indie-dev.at/overview-en/) contains an overview with tutorials
+[Indie-Dev](https://www.indie-dev.at/overview-en/) contains an overview/tutorials and the documentation as well.
